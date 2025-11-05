@@ -1,0 +1,6 @@
+[submodule "SDL"]
+	path = SDL
+	url = https://github.com/libsdl-org/SDL
+[submodule "cglm"]
+	path = cglm
+	url = https://github.com/recp/cglm/
